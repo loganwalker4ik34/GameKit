@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.plumajb.gamekit.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MinecraftClientMixin", "InteractionManagerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

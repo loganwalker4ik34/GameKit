@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "gamekit",
+  "version": "${version}",
+  "name": "GameKit",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.plumajb.gamekit.GameKit"] },
+  "mixins": [{ "config": "gamekit.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": "*", "fabric-api": "*", "minecraft": "*" }
+}
